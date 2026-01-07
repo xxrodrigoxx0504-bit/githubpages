@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/scss/style.css" />
+    <link
+      rel="stylesheet"
+      href="style/bootstrap/bootstrap-icons-1.13.1/bootstrap-icons.min.css"
+    />
+    <script
+      defer
+      src="style/bootstrap/dist/js/bootstrap.bundle.min.js"
+    ></script>
+    <script defer>
+      document.addEventListener("DOMContentLoaded", function () {
+        var popoverTriggerList = [].slice.call(
+          document.querySelectorAll('[data-bs-toggle="popover"]')
+        );
+        popoverTriggerList.map(function (popoverTriggerEl) {
+          new bootstrap.Popover(popoverTriggerEl);
+          // Solo para <a> con popover
+          if (popoverTriggerEl.tagName === "A") {
+            popoverTriggerEl.addEventListener("click", function (e) {
+              e.preventDefault();
+            });
+          }
+        });
+      });
+    </script>
+    <title>Inicio</title>
+  </head>
+  <body class="bg-body">
+    <header class="container-fluid bg-primary">
+      <div class="row justify-content-between">
+        <div class="col-xl-4">
+          <a href="index.html"
+            ><img
+              src="img/logo.png"
+              alt=""
+              class="img-fluid"
+              style="max-width: 200px"
+          /></a>
+        </div>
+        <div class="col-xl-4">
+          <h1 class="text-light text-center">
+            TU GUIA EN ESPAÑOL DE DRAGON BALL Z DOKKAN BATTLE
+          </h1>
+        </div>
+        <div class="col-xl-4">
+          <nav class="navbar navbar-expand-xl navbar-dark">
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#menu"
+              aria-controls="menu"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+              <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="Equipos.html">Equipos</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="Unidades.html"
+                    >Unidades</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="Eventos.html">Eventos</a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main class="container">
+      <div
+        id="carrusel"
+        class="carousel slide vh-100"
+        data-bs-ride="carousel"
+        data-bs-interval="3000"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carrusel"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Imagen 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carrusel"
+            data-bs-slide-to="1"
+            aria-label="Imagen 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carrusel"
+            data-bs-slide-to="2"
+            aria-label="Imagen 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active vh-100">
+            <img
+              src="img/cartas/carr_1.jpg"
+              class="d-block w-100"
+              alt="Imagen 1"
+              style="
+                height: 100%;
+                width: auto;
+                object-fit: cover;
+                object-position: center;
+              "
+            />
+          </div>
+          <div class="carousel-item vh-100">
+            <img
+              src="img/cartas/carr_2.jpg"
+              class="d-block w-100"
+              alt="Imagen 2"
+              style="
+                height: 100%;
+                width: auto;
+                object-fit: cover;
+                object-position: center;
+              "
+            />
+          </div>
+          <div class="carousel-item vh-100">
+            <img
+              src="img/cartas/carr_3.jpg"
+              class="d-block w-100"
+              alt="Imagen 3"
+              style="
+                height: 100%;
+                width: auto;
+                object-fit: cover;
+                object-position: center;
+              "
+            />
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carrusel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carrusel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+      <!-- Pestañas (nav-tabs) -->
+      <ul class="nav nav-tabs" id="myTab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link active"
+            id="tab1-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#tab1"
+            type="button"
+            role="tab"
+            aria-controls="tab1"
+            aria-selected="true"
+          >
+            Info general
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="tab2-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#tab2"
+            type="button"
+            role="tab"
+            aria-controls="tab2"
+            aria-selected="false"
+          >
+            Historia
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="tab3-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#tab3"
+            type="button"
+            role="tab"
+            aria-controls="tab3"
+            aria-selected="false"
+          >
+            Objetivo
+          </button>
+        </li>
+      </ul>
+
+      <!-- Contenido de las pestañas -->
+      <div class="tab-content" id="myTabContent">
+        <!-- Tarjeta 1 -->
+        <div
+          class="tab-pane fade show active"
+          id="tab1"
+          role="tabpanel"
+          aria-labelledby="tab1-tab"
+        >
+          <div class="col-xl-5 m-3 card">
+            <div class="card-body">
+              <h5 class="card-title text-light">
+                La mejor guia en español de Dragon ball Z Dokkan battle
+              </h5>
+              <p class="card-text text-light">
+                En esta web encontraras información basica y avanzada del juego,
+                Con explicaciones mas simples y con pocos tecnicismos para el
+                que no quiere leer pasivas interminables y con explicaciones de
+                conceptos complejos
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div
+          class="tab-pane fade"
+          id="tab2"
+          role="tabpanel"
+          aria-labelledby="tab2-tab"
+        >
+          <div class="col-xl-5 m-3 card">
+            <div class="card-body">
+              <h5 class="card-title text-light">
+                Porque Creamos este proyecto
+              </h5>
+              <p class="card-text text-light">
+                Esta pagina nacio para tener una guia de Dragon Ball Z dokkan
+                battle Con menos tecnicismos y explicaciones mas sencillas
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- Tarjeta 3 -->
+        <div
+          class="tab-pane fade"
+          id="tab3"
+          role="tabpanel"
+          aria-labelledby="tab3-tab"
+        >
+          <div class="col-xl-5 m-3 card">
+            <div class="card-body">
+              <h5 class="card-title text-light">Que buscamos lograr</h5>
+              <p class="card-text text-light">
+                Simplificar las largas explicaciones de las pasivas de los
+                nuevos personajes que cada vez se vuelven mas complejas
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="bg-primary text-white pt-4 pb-2">
+      <div class="container">
+        <div class="row">
+          <!-- Columna 1: Logo/Mensaje -->
+          <div class="col-md-4 mb-3">
+            <h5>Global Dokkan Guides</h5>
+            <p>© 2025 Global Dokkan Guides. Todos los derechos reservados.</p>
+          </div>
+          <!-- Columna 2: Enlaces -->
+          <div class="col-md-4 mb-3">
+            <h5>Enlaces</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html" class="text-white">Inicio</a></li>
+              <li>
+                <a
+                  href="#"
+                  class="text-white"
+                  data-bs-toggle="popover"
+                  data-bs-title="En desarrollo"
+                  data-bs-content="Este contenido no esta disponible"
+                  >Acerca</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-white"
+                  data-bs-toggle="popover"
+                  data-bs-title="En desarrollo"
+                  data-bs-content="Este contenido no esta disponible"
+                  >Servicios</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-white"
+                  data-bs-toggle="popover"
+                  data-bs-title="En desarrollo"
+                  data-bs-content="Este contenido no esta disponible"
+                  >Contacto</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- Columna 3: Redes Sociales -->
+          <div class="col-md-4 mb-3">
+            <h5>Síguenos</h5>
+            <a
+              href="#"
+              class="text-white me-2"
+              data-bs-toggle="popover"
+              data-bs-title="En desarrollo"
+              data-bs-content="Este contenido no esta disponible"
+              ><i class="bi bi-facebook"></i
+            ></a>
+            <a
+              href="#"
+              class="text-white me-2"
+              data-bs-toggle="popover"
+              data-bs-title="En desarrollo"
+              data-bs-content="Este contenido no esta disponible"
+              ><i class="bi bi-twitter"></i
+            ></a>
+            <a
+              href="#"
+              class="text-white"
+              data-bs-toggle="popover"
+              data-bs-title="En desarrollo"
+              data-bs-content="Este contenido no esta disponible"
+              ><i class="bi bi-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

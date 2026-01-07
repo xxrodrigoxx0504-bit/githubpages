@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/scss/style.css" />
+    <link rel="stylesheet" href="style/bootstrap/bootstrap-icons-1.13.1/bootstrap-icons.min.css">
+    <script
+      defer
+      src="style/bootstrap/dist/js/bootstrap.bundle.min.js"
+    ></script>
+    <script defer>
+      document.addEventListener("DOMContentLoaded", function () {
+        var popoverTriggerList = [].slice.call(
+          document.querySelectorAll('[data-bs-toggle="popover"]')
+        );
+        popoverTriggerList.map(function (popoverTriggerEl) {
+          new bootstrap.Popover(popoverTriggerEl);
+          // Solo para <a> con popover
+          if (popoverTriggerEl.tagName === "A") {
+            popoverTriggerEl.addEventListener("click", function (e) {
+              e.preventDefault();
+            });
+          }
+        });
+      });
+    </script>
+    <title>Inicio</title>
+  </head>
+  <body class="bg-body">
+    <header class="container-fluid bg-primary">
+      <div class="row justify-content-between">
+        <div class="col-xl-9">
+          <a href="index.html"
+            ><img
+              src="img/logo.png"
+              alt=""
+              class="img-fluid"
+              style="max-width: 200px"
+          /></a>
+        </div>
+        <div class="col-xl-3">
+          <nav class="navbar navbar-expand-xl navbar-dark">
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#menu"
+              aria-controls="menu"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+              <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="Equipos.html">Equipos</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="Unidades.html"
+                    >Unidades</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="Eventos.html">Eventos</a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main class="container">
+      <div class="row m-3 p-3 justify-content-center">
+        <div
+          class="col-xl-3 m-3 card text-light bg-dark rounded-3 overflow-hidden"
+          style="max-width: 400px"
+        >
+          <div class="row g-0">
+            <div class="col-auto" style="padding: 0">
+              <img
+                src="img/icon/gomah.png"
+                class="img-fluid rounded-start"
+                style="width: 90px; height: 90px; object-fit: cover; margin: 0"
+              />
+            </div>
+            <div class="col" style="padding-left: 0">
+              <div class="card-body py-2 px-3">
+                <h4 class="card-title mb-1 fw-bold">Threat of the Third Eye</h5>
+                <h5 class="mb-2">Third Eye Gomah</h6>
+                <h6 class="">
+                  Este personaje es ideal para equipos de categoria "poder
+                  demoniaco" y "extremo", tambien es buen personaje de slot 1 y
+                  para eventos muy largos
+                </h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="col-xl-3 m-3 card text-light bg-dark rounded-3 overflow-hidden"
+          style="max-width: 400px"
+        >
+          <div class="row g-0">
+            <div class="col-auto" style="padding: 0">
+              <img
+                src="img/icon/ssj4goku.png"
+                class="img-fluid rounded-start"
+                style="width: 90px; height: 90px; object-fit: cover; margin: 0"
+              />
+            </div>
+            <div class="col" style="padding-left: 0">
+              <div class="card-body py-2 px-3">
+                <h4 class="card-title mb-1 fw-bold">Spirited Showdown</h5>
+                <h5 class="mb-2">Ssj 4 Goku (Mini) (DAIMA)</h6>
+                <h6 class="">
+                  Este personaje es ideal para equipos de categoria "poder
+                  demoniaco" y "saiyan puro", tambien es buen personaje de slot 2 y
+                  para eventos cortos
+                </h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="col-xl-3 m-3 card text-light bg-dark rounded-3 overflow-hidden"
+          style="max-width: 400px"
+        >
+          <div class="row g-0">
+            <div class="col-auto" style="padding: 0">
+              <img
+                src="img/icon/ssj4gogeta.png"
+                class="img-fluid rounded-start"
+                style="width: 90px; height: 90px; object-fit: cover; margin: 0"
+              />
+            </div>
+            <div class="col" style="padding-left: 0">
+              <div class="card-body py-2 px-3">
+                <h4 class="card-title mb-1 fw-bold">Fighter of Ultimate Radiance</h5>
+                <h5 class="mb-2">Ssj 4 Gogeta</h6>
+                <h6 class="">
+                  Este personaje es ideal para todos los equipos en los que entra, tambien es buen personaje de slot 1, 2 y 3.
+                  Sirve para enventos de corta y larga duracion
+                </h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="col-xl-3 m-3 card text-light bg-dark rounded-3 overflow-hidden"
+          style="max-width: 400px"
+        >
+          <div class="row g-0">
+            <div class="col-auto" style="padding: 0">
+              <img
+                src="img/icon/omega.png"
+                class="img-fluid rounded-start"
+                style="width: 90px; height: 90px; object-fit: cover; margin: 0"
+              />
+            </div>
+            <div class="col" style="padding-left: 0">
+              <div class="card-body py-2 px-3">
+                <h4 class="card-title mb-1 fw-bold">World Shrouded in Evil Power</h5>
+                <h5 class="mb-2">Omega Shenron</h6>
+                <h6 class="">
+                  Este personaje es ideal para todos los equipos en los que entra, tambien es buen personaje de slot 1, 2 y 3.
+                  Sirve para enventos de corta y larga duracion
+                </h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="col-xl-3 m-3 card text-light bg-dark rounded-3 overflow-hidden"
+          style="max-width: 400px"
+        >
+          <div class="row g-0">
+            <div class="col-auto" style="padding: 0">
+              <img
+                src="img/icon/ssj4gokuyssj4vegeta.png"
+                class="img-fluid rounded-start"
+                style="width: 90px; height: 90px; object-fit: cover; margin: 0"
+              />
+            </div>
+            <div class="col" style="padding-left: 0">
+              <div class="card-body py-2 px-3">
+                <h4 class="card-title mb-1 fw-bold">Saiyan Warriors with Ultimate Power</h5>
+                <h5 class="mb-2">Ssj 4 Goku & Ssj 4 Vegeta</h6>
+                <h6 class="">
+                  Este personaje es ideal para equipos de categoria "poder
+                  de gran mono" y "guerrero fusionado", tambien es buen personaje de slot 1 y 2. Muy util
+                  para eventos muy largos
+                </h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="col-xl-3 m-3 card text-light bg-dark rounded-3 overflow-hidden"
+          style="max-width: 400px"
+        >
+          <div class="row g-0">
+            <div class="col-auto" style="padding: 0">
+              <img
+                src="img/icon/ssjggokussjgvegeta.png"
+                class="img-fluid rounded-start"
+                style="width: 90px; height: 90px; object-fit: cover; margin: 0"
+              />
+            </div>
+            <div class="col" style="padding-left: 0">
+              <div class="card-body py-2 px-3">
+                <h4 class="card-title mb-1 fw-bold">Divine Warriors with Infinite Power</h5>
+                <h5 class="mb-2">Ssj God Goku & Ssj God Vegeta</h6>
+                <h6 class="">
+                  Este personaje es ideal para equipos de categoria "poder
+                  que supera al supe saiyan" y "guerrero fusionado", tambien es buen personaje de slot 1 y 2. Muy util
+                  para eventos muy largos
+                </h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="col-xl-3 m-3 card text-light bg-dark rounded-3 overflow-hidden"
+          style="max-width: 400px"
+        >
+          <div class="row g-0">
+            <div class="col-auto" style="padding: 0">
+              <img
+                src="img/icon/ssjssvegeta.png"
+                class="img-fluid rounded-start"
+                style="width: 90px; height: 90px; object-fit: cover; margin: 0"
+              />
+            </div>
+            <div class="col" style="padding-left: 0">
+              <div class="card-body py-2 px-3">
+                <h4 class="card-title mb-1 fw-bold">Fight to Protect Pride and Keep Oaths</h5>
+                <h5 class="mb-2">Ssj God SS Evolved Vegeta</h6>
+                <h6 class="">
+                  Este personaje Desafortunadamente no es util desde su salida, poco recomendable en eventos actuales
+                </h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="col-xl-3 m-3 card text-light bg-dark rounded-3 overflow-hidden"
+          style="max-width: 400px"
+        >
+          <div class="row g-0">
+            <div class="col-auto" style="padding: 0">
+              <img
+                src="img/icon/broly.png"
+                class="img-fluid rounded-start"
+                style="width: 90px; height: 90px; object-fit: cover; margin: 0"
+              />
+            </div>
+            <div class="col" style="padding-left: 0">
+              <div class="card-body py-2 px-3">
+                <h4 class="card-title mb-1 fw-bold">Universe-Devastating Combat Power</h5>
+                <h5 class="mb-2">Broly</h6>
+                <h6 class="">
+                  Este personaje es un comodin para cada equipo en el que entra
+                </h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="col-xl-3 m-3 card text-light bg-dark rounded-3 overflow-hidden"
+          style="max-width: 400px"
+        >
+          <div class="row g-0">
+            <div class="col-auto" style="padding: 0">
+              <img
+                src="img/icon/gohanbeast.png"
+                class="img-fluid rounded-start"
+                style="width: 90px; height: 90px; object-fit: cover; margin: 0"
+              />
+            </div>
+            <div class="col" style="padding-left: 0">
+              <div class="card-body py-2 px-3">
+                <h4 class="card-title mb-1 fw-bold">Newfound Power Beyond the Ultimate</h5>
+                <h5 class="mb-2">Gohan (Beast)</h6>
+                <h6 class="">
+                  Este personaje es el tanque mas longevo del juego, medianamente util casi dos años desde su salida
+                </h6>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="bg-primary text-white pt-4 pb-2">
+      <div class="container">
+        <div class="row">
+          <!-- Columna 1: Logo/Mensaje -->
+          <div class="col-md-4 mb-3">
+            <h5>Global Dokkan Guides</h5>
+            <p>© 2025 Global Dokkan Guides. Todos los derechos reservados.</p>
+          </div>
+          <!-- Columna 2: Enlaces -->
+          <div class="col-md-4 mb-3">
+            <h5>Enlaces</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html" class="text-white">Inicio</a></li>
+              <li>
+                <a
+                  href="#"
+                  class="text-white"
+                  data-bs-toggle="popover"
+                  data-bs-title="En desarrollo"
+                  data-bs-content="Este contenido no esta disponible"
+                  >Acerca</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-white"
+                  data-bs-toggle="popover"
+                  data-bs-title="En desarrollo"
+                  data-bs-content="Este contenido no esta disponible"
+                  >Servicios</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-white"
+                  data-bs-toggle="popover"
+                  data-bs-title="En desarrollo"
+                  data-bs-content="Este contenido no esta disponible"
+                  >Contacto</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- Columna 3: Redes Sociales -->
+          <div class="col-md-4 mb-3">
+            <h5>Síguenos</h5>
+            <a
+              href="#"
+              class="text-white me-2"
+              data-bs-toggle="popover"
+              data-bs-title="En desarrollo"
+              data-bs-content="Este contenido no esta disponible"
+              ><i class="bi bi-facebook"></i
+            ></a>
+            <a
+              href="#"
+              class="text-white me-2"
+              data-bs-toggle="popover"
+              data-bs-title="En desarrollo"
+              data-bs-content="Este contenido no esta disponible"
+              ><i class="bi bi-twitter"></i
+            ></a>
+            <a
+              href="#"
+              class="text-white"
+              data-bs-toggle="popover"
+              data-bs-title="En desarrollo"
+              data-bs-content="Este contenido no esta disponible"
+              ><i class="bi bi-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

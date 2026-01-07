@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/scss/style.css" />
+    <link
+      rel="stylesheet"
+      href="style/bootstrap/bootstrap-icons-1.13.1/bootstrap-icons.min.css"
+    />
+    <script
+      defer
+      src="style/bootstrap/dist/js/bootstrap.bundle.min.js"
+    ></script>
+    <script defer>
+      document.addEventListener("DOMContentLoaded", function () {
+        var popoverTriggerList = [].slice.call(
+          document.querySelectorAll('[data-bs-toggle="popover"]')
+        );
+        popoverTriggerList.map(function (popoverTriggerEl) {
+          new bootstrap.Popover(popoverTriggerEl);
+          // Solo para <a> con popover
+          if (popoverTriggerEl.tagName === "A") {
+            popoverTriggerEl.addEventListener("click", function (e) {
+              e.preventDefault();
+            });
+          }
+        });
+      });
+    </script>
+    <title>Inicio</title>
+  </head>
+  <body class="bg-body">
+    <header class="container-fluid bg-primary">
+      <div class="row justify-content-between">
+        <div class="col-xl-9">
+          <a href="index.html"
+            ><img
+              src="img/logo.png"
+              alt=""
+              class="img-fluid"
+              style="max-width: 200px"
+          /></a>
+        </div>
+        <div class="col-xl-3">
+          <nav class="navbar navbar-expand-xl navbar-dark">
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#menu"
+              aria-controls="menu"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+              <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="Equipos.html">Equipos</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="Unidades.html"
+                    >Unidades</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="Eventos.html">Eventos</a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main class="container">
+      <h2 class="text-center text-light">
+        Crea y genera tu equipo desde una unidad
+      </h2>
+      <form>
+        <!-- Fila 1: nombre del personaje (ocupa todo) -->
+        <div class="row mb-3 align-items-center">
+          <label for="nombre" class="col-sm-3 col-form-label text-light">
+            Nombre del personaje
+          </label>
+          <div class="col-sm-9">
+            <input
+              type="text"
+              class="form-control"
+              id="nombre"
+              placeholder="Ej: Goku SSJ4"
+            />
+          </div>
+        </div>
+
+        <!-- Fila 2: color + categoría central (2 columnas en desktop) -->
+        <div class="row mb-3">
+          <div class="col-md-6 mb-3 mb-md-0">
+            <label for="color" class="form-label text-light">Color</label>
+            <select id="color" class="form-select">
+              <option selected disabled>Selecciona color</option>
+              <option value="FIS">FIS</option>
+              <option value="AGL">AGL</option>
+              <option value="STR">STR</option>
+              <option value="TEQ">TEQ</option>
+              <option value="INT">INT</option>
+            </select>
+          </div>
+
+          <div class="col-md-6">
+            <label for="categoriaCentral" class="form-label text-light"
+              >Categoría central</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              id="categoriaCentral"
+              placeholder="Ej: Realm of Gods"
+            />
+          </div>
+        </div>
+
+        <!-- Fila 3: linkeador + rol + tipo de evento (3 columnas en desktop) -->
+        <div class="row mb-3">
+          <div class="col-md-4 mb-3 mb-md-0">
+            <label for="linkeador" class="form-label text-light"
+              >Linkeador</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              id="linkeador"
+              placeholder="Ej: Mejor compañero"
+            />
+          </div>
+
+          <div class="col-md-4 mb-3 mb-md-0">
+            <label for="rol" class="form-label text-light">Rol</label>
+            <select id="rol" class="form-select">
+              <option selected disabled>Selecciona rol</option>
+              <option value="damage">Tanque</option>
+              <option value="support">Pegador</option>
+              <option value="tank">Flooter</option>
+            </select>
+          </div>
+
+          <div class="col-md-4">
+            <label for="tipoEvento" class="form-label text-light"
+              >Tipo de evento</label
+            >
+            <select id="tipoEvento" class="form-select">
+              <option selected disabled>Selecciona tipo</option>
+              <option value="dokkan">Dokkan Event</option>
+              <option value="redzone">Red Zone</option>
+              <option value="esbr">ESBR / SBR</option>
+              <option value="wt">World Tournament</option>
+              <option value="otros">Otros</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Fila 4: tipo (super/extremo) en 2 columnas: etiqueta + select -->
+        <div class="row mb-3 align-items-center">
+          <label for="tipo" class="col-sm-3 col-form-label text-light">
+            Tipo (super / extremo)
+          </label>
+          <div class="col-sm-9">
+            <select id="tipo" class="form-select">
+              <option selected disabled>Selecciona tipo</option>
+              <option value="super">Super</option>
+              <option value="extremo">Extremo</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Botones -->
+        <div class="row">
+          <div class="col text-end">
+            <button type="reset" class="btn btn-outline-secondary me-2">
+              Limpiar
+            </button>
+            <button
+              type="button"
+              class="btn btn-lg btn-primary"
+              data-bs-toggle="popover"
+              data-bs-title="En desarrollo"
+              data-bs-content="Este contenido no esta disponible"
+            >
+              Guardar
+            </button>
+          </div>
+        </div>
+      </form>
+    </main>
+    <footer class="bg-primary text-white pt-4 pb-2">
+      <div class="container">
+        <div class="row">
+          <!-- Columna 1: Logo/Mensaje -->
+          <div class="col-md-4 mb-3">
+            <h5>Global Dokkan Guides</h5>
+            <p>© 2025 Global Dokkan Guides. Todos los derechos reservados.</p>
+          </div>
+          <!-- Columna 2: Enlaces -->
+          <div class="col-md-4 mb-3">
+            <h5>Enlaces</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html" class="text-white">Inicio</a></li>
+              <li>
+                <a
+                  href="#"
+                  class="text-white"
+                  data-bs-toggle="popover"
+                  data-bs-title="En desarrollo"
+                  data-bs-content="Este contenido no esta disponible"
+                  >Acerca</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-white"
+                  data-bs-toggle="popover"
+                  data-bs-title="En desarrollo"
+                  data-bs-content="Este contenido no esta disponible"
+                  >Servicios</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-white"
+                  data-bs-toggle="popover"
+                  data-bs-title="En desarrollo"
+                  data-bs-content="Este contenido no esta disponible"
+                  >Contacto</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- Columna 3: Redes Sociales -->
+          <div class="col-md-4 mb-3">
+            <h5>Síguenos</h5>
+            <a
+              href="#"
+              class="text-white me-2"
+              data-bs-toggle="popover"
+              data-bs-title="En desarrollo"
+              data-bs-content="Este contenido no esta disponible"
+              ><i class="bi bi-facebook"></i
+            ></a>
+            <a
+              href="#"
+              class="text-white me-2"
+              data-bs-toggle="popover"
+              data-bs-title="En desarrollo"
+              data-bs-content="Este contenido no esta disponible"
+              ><i class="bi bi-twitter"></i
+            ></a>
+            <a
+              href="#"
+              class="text-white"
+              data-bs-toggle="popover"
+              data-bs-title="En desarrollo"
+              data-bs-content="Este contenido no esta disponible"
+              ><i class="bi bi-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
